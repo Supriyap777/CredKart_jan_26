@@ -1,0 +1,12 @@
+
+Opening Firefox browser
+result_list--> ['Pass']
+Test Case Passed
+result_list--> ['Pass', 'Pass']
+Test Case Passed
+result_list--> ['Pass', 'Pass', 'Pass']
+Test Case Passed
+result_list--> ['Pass', 'Pass', 'Pass', 'Pass']
+Test Case Passed
+
+Browser Closed

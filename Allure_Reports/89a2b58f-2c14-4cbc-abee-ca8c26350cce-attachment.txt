@@ -1,0 +1,10 @@
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:66 Testcase test_CredKart_login_002 is started
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:70 Opening Browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:80 Entering the Email Credencetest@test.com
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:86 Entering the Password
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:92 Clicking on Login Button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:111 Checking the Login Status
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:113 User Login Successfully and taking screenshot
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:115 Clicking on Menu button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:117 Clicking on Logout button
+[32mINFO    [0m root:test_Credkart_User_Profile_001.py:123 Testcase test_CredKart_login_002 is Completed
