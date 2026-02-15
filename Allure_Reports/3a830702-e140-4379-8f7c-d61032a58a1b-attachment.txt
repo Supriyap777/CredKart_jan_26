@@ -1,6 +1,0 @@
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:45 Testcase test_verify_url_001 is started
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:47 Opening Browser and getting https://automation.credence.in/login
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:48 Checking Driver Title
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:52 Testcase test_verify_url_001 is Passed
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:53 Taking Screenshot
-[32mINFO    [0m root:test_Credkart_User_Profile_001.py:60 Testcase test_verify_url_001 is Completed
